@@ -186,7 +186,7 @@ const ABOUT_US = [
 
   },
   {
-    image: "/assets/images/licenses/رزومه فیدارسازه.webp",
+    image: "/assets/images/licenses/portfolio-fidar-saze-bondar1.webp",
     title: { fa: 'لوح سپاس', en: 'Certificate of Appreciation' },
     content: {
       fa: '',
@@ -195,7 +195,7 @@ const ABOUT_US = [
 
   },
   {
-    image: "/assets/images/licenses/رزومه فیدارسازه1.webp",
+    image: "/assets/images/licenses/portfolio-fidar-saze-bondar2.webp",
     title: { fa: 'لوح سپاس', en: 'Certificate of Appreciation' },
     content: {
       fa: '',
@@ -204,7 +204,7 @@ const ABOUT_US = [
 
   },
   {
-    image: "/assets/images/licenses/رزومه فیدارسازه2.webp",
+    image: "/assets/images/licenses/portfolio-fidar-saze-bondar3.webp",
     title: { fa: 'لوح سپاس', en: 'Certificate of Appreciation' },
     content: {
       fa: '',
