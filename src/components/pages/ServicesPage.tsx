@@ -178,7 +178,7 @@ const ServicesPageComponent: React.FC<ServicesPageProps> = ({
             <main className='scroll-smooth overflow-x-clip'>
                 {/* 1. Page Hero — full-screen banner + breadcrumb */}
                 <section className="w-full flex justify-center relative top-0 left-0 z-40">
-                    <div className="bg-primary relative flex flex-col w-full h-screen md:h-[50vh]  px-5 pb-8 pt-14 lg:p-14">
+                    <div className="bg-primary relative flex flex-col w-full h-[50vh]  px-5 pb-8 pt-14 lg:p-14">
 
                         <div className="rounded-4xl lg:items-center w-full flex-1 relative flex overflow-hidden [word-break:break-word] justify-center">
 

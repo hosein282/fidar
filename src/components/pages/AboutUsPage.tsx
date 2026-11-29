@@ -239,7 +239,7 @@ const AboutUsPageComponent: React.FC<AboutUsPageProps> = ({
 
     const interval = setInterval(() => {
       setActive((prev) => (prev + 1) % VALUE.length);
-    }, 5000);
+    }, 7000);
     return () => clearInterval(interval);
 
   }, [currentLang, isFa]);
@@ -302,7 +302,7 @@ const AboutUsPageComponent: React.FC<AboutUsPageProps> = ({
   const scrollByAmount = (dir: 'left' | 'right') => {
     const el = scrollRef.current;
     if (!el) return;
-    const amount =  100;// el.clientWidth;
+    const amount = 100;// el.clientWidth;
     el.scrollBy({ left: dir === 'left' ? (-amount) : amount, behavior: 'smooth' });
   };
 
@@ -362,7 +362,7 @@ const AboutUsPageComponent: React.FC<AboutUsPageProps> = ({
         </section>
 
         {/* 4. Genuine Mastery — full-width parallax band */}
-        <section className="relative h-[60vh]  overflow-hidden lg:block bg-white ">
+        <section className="relative  lg:h-[70vh] h-[85vh] overflow-hidden lg:block bg-white ">
           <div className="absolute inset-0">
             {VALUE.map((slide, index) => (<div key={slide.title.en}
               className={`absolute inset-0 transition-all duration-800 delay-50 ease-in-out ${index === active ? "translate-y-0 opacity-100" : index < active ? "-translate-y-full " : "translate-y-full "}`}
@@ -384,7 +384,7 @@ const AboutUsPageComponent: React.FC<AboutUsPageProps> = ({
                 <div key={index}
                   className="h-full w-full shrink-0 items-center  hidden lg:flex " >
                   <div className=" w-full items-center pl-4 pr-4 ">
-                    <h2 className="text-4xl font-normal leading-tight text-white lg:text-5xl"> {isFa ? slide.title.fa : slide.title.en} </h2>
+                    <h2 className="text-4xl font-black leading-tight text-white lg:text-5xl"> {isFa ? slide.title.fa : slide.title.en} </h2>
                   </div>
                   <div className="flex h-full w-screen flex-col justify-end ">
 
@@ -411,10 +411,9 @@ const AboutUsPageComponent: React.FC<AboutUsPageProps> = ({
 
                     </div>
 
-                    <div className={`flex h-[51%]  items-center  -mt-px -mb-px bg-white py-9 pl-24 px-14 ${isFa ? "rounded-r-3xl" : "rounded-l-3xl"}`}>
+                    <div className={`flex h-[51%]  items-center  -mt-px -mb-px bg-surface py-9 pl-24 px-14 ${isFa ? "rounded-r-3xl" : "rounded-l-3xl"}`}>
                       <p className="text-2xl font-normal  leading-loose text-slate-900 lg:text-xl"> {isFa ? slide.desc.fa : slide.desc.en} </p>
                     </div>
-
                     <div className="flex h-1/4 w-full justify-end">
                       <div
                         className="relative z-10 h-6 w-6 bg-white"
@@ -432,7 +431,7 @@ const AboutUsPageComponent: React.FC<AboutUsPageProps> = ({
                           }
                         }
                       />
-                      <div className="w-1/4 bg-white" />
+                      <div className="w-1/4 bg-surface" />
 
                     </div>
                   </div>
@@ -447,7 +446,7 @@ const AboutUsPageComponent: React.FC<AboutUsPageProps> = ({
 
                     <div className={`flex h-2/4 w-full ${isFa ? "justify-end" : "justify-start"} `} >
                       <div
-                        className="relative z-10 h-6 w-6 bg-white self-end"
+                        className="relative z-10 h-6 w-6 bg-surface opacity-75 self-end"
                         style={{
                           WebkitMaskImage:
                             "radial-gradient(circle at 100% 0%, transparent 0 24px, black 24px)",
@@ -458,7 +457,10 @@ const AboutUsPageComponent: React.FC<AboutUsPageProps> = ({
 
                     </div>
 
+                    <div className="flex h-5/8 lg:h-2/4  items-center rounded-r-3xl -mt-px -mb-px py49 pl-10 pr-10 lg:pr-24 bg-surface opacity-75">
 
+                      <p className="text-md font-normal  leading-relaxed text-slate-900 lg:text-4xl"> {isFa ? slide.desc.fa : slide.desc.en} </p>
+                    </div>
 
                     <div className={`flex h-1/4 w-full  ${isFa ? "justify-end" : "justify-start"} `}>
                       <div
@@ -497,7 +499,7 @@ const AboutUsPageComponent: React.FC<AboutUsPageProps> = ({
 
               <h2 className='my-10 mb-24 text-primary text-4xl font-black text-center '>
 
-                {isFa? 'اعتبار ما'   : "Certificates and Customer Satisfaction"}
+                {isFa ? 'اعتبار ما' : "Certificates and Customer Satisfaction"}
               </h2>
 
               {/* فلش راست — فقط اگر بتوان به راست اسکرول کرد */}
